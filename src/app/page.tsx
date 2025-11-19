@@ -141,7 +141,7 @@ export default function Home() {
           >
             Allen School
           </a>
-          . This summer, I&apos;m interning at&nbsp;
+          . This past summer, I interned at&nbsp;
           <a
             href="https://www.apple.com/"
             target="_blank"
