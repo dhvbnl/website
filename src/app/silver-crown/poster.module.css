@@ -1,20 +1,20 @@
 @media screen {
   html:has(.page), body:has(.page) {
-    background-color: #ff3926;
+    background-color: #101010;
   }
-  @supports (-webkit-touch-callout: none) {
-    /* Safari samples fixed elements along the top edge for its toolbar tint. */
-    .page::before {
-      content: "";
-      position: fixed;
-      inset: 0 0 auto;
-      height: max(1px, env(safe-area-inset-top, 0px));
-      background-color: var(--red);
-      pointer-events: none;
-      z-index: 1;
-    }
+  .cover {
+    position: relative;
+    padding-top: env(safe-area-inset-top, 0px);
   }
-  .cover { padding-top: env(safe-area-inset-top, 0px); }
+  /* Extend only the top edge during rubber-band scrolling. */
+  .cover::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 100%;
+    height: 100vh;
+    background: var(--red);
+    pointer-events: none;
+  }
   .page { padding-bottom: env(safe-area-inset-bottom, 0px); }
   .wrap { padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px); }
 }
