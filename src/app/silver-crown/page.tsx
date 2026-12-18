@@ -3,6 +3,7 @@ import Share from "./share";
 import s from "./poster.module.css";
 
 const anton = localFont({src:"./anton-latin-400-normal.woff2"});
+export const viewport = { themeColor: "#ff3926", viewportFit: "cover" } as const;
 export const metadata = { title: "The Silver Crown Affair | Dhruv’s Casino Gala" };
 
 function Spade() {
