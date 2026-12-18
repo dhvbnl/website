@@ -1,0 +1,38 @@
+.page {
+  --ink: #101010;
+  --red: #ff3926;
+  min-height:100svh;
+  background:var(--ink);
+  color:#f6f4ec;
+  font-family:var(--font-geist-sans),sans-serif;
+}
+.wrap {width:min(89%,1060px); margin:auto; container-type:inline-size;}
+.cover {background:var(--red);color:var(--ink);}
+.art {display:flex;align-items:center;justify-content:space-between;padding:4.6cqw 0 5cqw;}
+.art h1 {font-size:13.6cqw;text-transform:uppercase;line-height:.99;letter-spacing:-.045em;margin-left:-.35cqw;}
+.spade {width:42%;fill:var(--ink);flex:none;}
+.story {display:grid;grid-template-columns: 46% 1fr;gap:5%;padding:clamp(28px,5cqw,54px) 0;}
+.story + .story {border-top:1px solid #595955;}
+.story h2 {font-size:clamp(30px,4.5cqw,48px);letter-spacing:-.065em;font-weight:550;line-height:1.05;}
+.story p {font-size:clamp(17px,2.2cqw,20px);line-height:1.46;letter-spacing:-.022em;color:#dad9d4;}
+.story p+p {margin-top:1em;}
+.story strong {color:#ff604d;font-weight:600;}
+@container (max-width: 720px) {
+  .story {display:block;}
+  .story h2 {font-size:clamp(28px,7.8cqw,44px);margin-bottom:22px;}
+  .story p {font-size:clamp(17px,3.5cqw,20px);}
+}
+@media print {.page {color:black;background:white;}}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .spade ellipse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ripple 4.8s ease-in-out infinite;
+  }
+}
+@keyframes ripple {
+  0%, 55%, 100% { transform: scale(1); stroke-width: 2.2; }
+  20% { transform: scale(1.022); stroke-width: 3.4; }
+  38% { transform: scale(.993); stroke-width: 1.8; }
+}
