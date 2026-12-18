@@ -23,6 +23,7 @@ export default function Briefing() {
           <section className="border-y border-[#ed3049]/70 py-5">
             <h2 className="mb-2 font-serif text-3xl">Who killed Dhruv?</h2>
             <p>Identify the killer, uncover their motive and connect the clues that prove your case.</p>
+            <p className="mt-4"><strong className="text-[#ff7684]">Don’t show your chit to other guests.</strong> Read your public clue aloud or explain it in your own words. Keep any private instructions to yourself.</p>
             <p className="mt-4">Once you have a suspect, write their name on the back of your card and give it to Dhruv.</p>
           </section>
         </div>
